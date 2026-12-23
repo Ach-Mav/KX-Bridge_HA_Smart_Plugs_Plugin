@@ -2,7 +2,7 @@
 
 A [KX-Bridge](https://gitea.it-drui.de/viewit/KX-Bridge-Release) plugin that brings your Home Assistant-managed smart plugs right into the Kobra X dashboard. Instead of a per-brand integration (Meross, Tuya, Shelly, Sonoff, Tasmota...), it talks to the **Home Assistant REST API** and exposes any `switch.*` / `light.*` entity as a live ON/OFF toggle — so anything HA can control, you can control from the bridge.
 
-![Dashboard toggle tiles](docs/dashboard-toggles.png)
+<img src="docs/dashboard-toggles.png" title="" alt="Dashboard toggle tiles" data-align="center" />
 
 ## ✨ Features
 
@@ -80,7 +80,7 @@ docker compose up -d
 
 **Step 2 — Connect the plugin.** In KX-Bridge: **Settings → Plugins → HA Smart Plugs**. Enter your HA URL (e.g. `http://192.168.1.100:8123`) and the token, then click **Save and connect**. The status line should turn green: `connected (N devices)`.
 
-![Configuration modal](docs/config-modal.png)
+<img src="docs/config-modal.png" title="" alt="Configuration modal" data-align="center" />
 
 **Step 3 — Define channels.** Click **+ Add channel**, pick a device from the dropdown (auto-populated from HA), and give it a friendly label (e.g. "ACE 2 Pro", "Prolunga"). Repeat per device, then click **Save channels**.
 
