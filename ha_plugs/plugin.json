@@ -1,0 +1,11 @@
+{
+  "id": "ha_plugs",
+  "api_version": 2,
+  "name": "HA Smart Plugs",
+  "version": "1.0.0",
+  "author": "Alex Man",
+  "description": "Control any WiFi smart plug (Meross, Tuya, Shelly, Sonoff, Tasmota) exposed by Home Assistant",
+  "icon": "🔌",
+  "kind": "service",
+  "entry": "plugin:HaPlugsPlugin"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "HA Smart Plugs",
+  "slot": "settings",
+  "order": 0,
+  "dashboard": true
+}
