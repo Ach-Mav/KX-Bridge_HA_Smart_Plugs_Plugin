@@ -113,8 +113,6 @@ All values are stored in `ha_plugs_config.json` inside the plugin folder — no 
 - HA scene / automation triggers as one-shot dashboard buttons.
 - Group tiles by room using HA `attributes.area_id`.
 
-Pull requests welcome!
-
 ## 📄 License
 
 GPL-3.0
